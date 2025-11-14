@@ -1,0 +1,36 @@
+# --------------------------------
+# Python Caches and Compiled Files
+#---------------------------------
+__pycache__/
+*.py[cod]
+
+# -------------------
+# Tests and Coverage
+# -------------------
+*.pytest_cache
+.coverage
+
+# ---------------
+# Database & Logs
+# ---------------
+*.db
+
+# -------------------
+# Virtual Enviroments
+# -------------------
+.env
+supply_env
+
+# -----------------------
+#Project-specific Folders
+# -----------------------
+logs/
+supplyon/
+zip/
+
+#-----------------------
+# Editer /  System Files
+#-----------------------
+.vscode/
+Thumbs.db 
+.DS_Store 
